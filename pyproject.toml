@@ -1,0 +1,6 @@
+[project]
+name = "planb"
+version = "0.1.0"
+description = "Personal data export & knowledge-base tooling"
+requires-python = ">=3.12"
+dependencies = []

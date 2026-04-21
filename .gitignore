@@ -1,2 +1,20 @@
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
+
+# uv / python runtime
+.venv/
+__pycache__/
+*.pyc
+.claude/
+
+# playwright-cli run artefacts (snapshots, console dumps)
+.playwright-cli/
+
+# xhs-export private data — do not commit
+xhs-export/favorites-list.jsonl
+xhs-export/favorites-enriched.jsonl
+xhs-export/favorites-digest.md
+xhs-export/followings.jsonl
+
+# mobile HAR captures — do not commit (contain session tokens)
+*.har
